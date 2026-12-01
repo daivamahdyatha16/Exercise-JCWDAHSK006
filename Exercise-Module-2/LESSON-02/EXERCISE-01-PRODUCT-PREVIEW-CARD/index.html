@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+		<link
+			href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+			rel="stylesheet"
+		/>
+		<title>SALE! Chanel Perfume</title>
+		<style>
+			* {
+				margin: 0;
+				padding: 0;
+				font-family: "Montserrat", sans-serif;
+			}
+
+			*,
+			*::before,
+			*::after {
+				box-sizing: border-box;
+			}
+
+			body {
+				background-color: #f2ebe2;
+				padding: 24px 0;
+				min-height: 100vh;
+				display: flex;
+				align-items: center;
+				justify-content: center;
+			}
+
+			p {
+				line-height: 23px;
+			}
+
+			#mobile-container {
+				margin: auto;
+			}
+
+			.category-label {
+				color: rgba(108, 114, 137, 1);
+				text-transform: uppercase;
+				letter-spacing: 4px;
+				font-weight: normal;
+			}
+
+			.category-text {
+				font-size: 12px;
+			}
+
+			.description-text {
+				font-size: 14px;
+			}
+
+			.large-text {
+				font-size: 32px;
+			}
+
+			.space-bottom {
+				margin-bottom: 16px;
+			}
+
+			.price-text {
+				color: #3d8168;
+			}
+
+			.muted-text {
+				color: rgba(108, 114, 137, 1);
+			}
+
+			.fraunces-text {
+				font-family: "Fraunces", serif;
+				line-height: 32px;
+			}
+
+			.old-price {
+				margin-left: 12px;
+				font-weight: 400;
+				font-size: 13px;
+				text-decoration: line-through;
+			}
+
+			.card {
+				width: 343px;
+				display: grid;
+				grid-template-columns: 1fr;
+				border: 0.5px solid rgb(205, 205, 205);
+				border-radius: 10px;
+				overflow: hidden;
+				box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.1);
+			}
+
+			.card-content {
+				padding: 32px 24px;
+				background-color: white;
+			}
+
+			.card-image {
+				width: 100%;
+				height: 240px;
+				overflow: hidden;
+			}
+
+			.object-cover {
+				object-fit: cover;
+				width: 100%;
+				height: 100%;
+			}
+
+			.add-cart-button {
+				width: 100%;
+				padding: 12px 0;
+				background-color: #3d8168;
+				border: none;
+				color: white;
+				font-size: 14px;
+				font-weight: bold;
+				border-radius: 10px;
+				cursor: pointer;
+				display: flex;
+				justify-content: center;
+				align-items: center;
+				gap: 8px;
+			}
+
+			.add-cart-button:hover {
+				background-color: #82b3a6;
+			}
+
+			@media (min-width: 768px) {
+				body {
+					padding: 24px;
+				}
+
+				.card {
+					width: 600px;
+					grid-template-columns: 1fr 1fr;
+				}
+
+				.card-image {
+					height: auto;
+				}
+			}
+		</style>
+	</head>
+	<body>
+		<div id="mobile-container" class="card">
+			<div class="card-image">
+				<img
+					class="object-cover"
+					src="./assets/perfume.png"
+					alt="Chanel Perfume: Gabrielle Essence Eau De Parfum"
+				/>
+			</div>
+			<div class="card-content">
+				<h6 class="category-label space-bottom category-text">Perfume</h6>
+				<h2 class="fraunces-text space-bottom large-text">Gabrielle Essence Eau De Parfum</h2>
+				<p class="space-bottom description-text muted-text">
+					A floral, solar and voluptuous interpretation composed by Olivier
+					Polge, Perfumer-Creator for the House of CHANEL.
+				</p>
+				<h2 class="fraunces-text space-bottom price-text large-text">
+					$149.99<sup class="old-price muted-text">$169.99</sup>
+				</h2>
+				<button class="add-cart-button" type="button">
+					<svg
+						aria-hidden="true"
+						xmlns="http://www.w3.org/2000/svg"
+						width="24"
+						height="24"
+						fill="none"
+						viewBox="0 0 24 24"
+					>
+						<path
+							stroke="currentColor"
+							stroke-linecap="round"
+							stroke-linejoin="round"
+							stroke-width="2"
+							d="M5 4h1.5L9 16m0 0h8m-8 0a2 2 0 1 0 0 4 2 2 0 0 0 0-4Zm8 0a2 2 0 1 0 0 4 2 2 0 0 0 0-4Zm-8.5-3h9.25L19 7H7.312"
+						/>
+					</svg>
+					<span>Add to Cart</span>
+				</button>
+			</div>
+		</div>
+	</body>
+</html>

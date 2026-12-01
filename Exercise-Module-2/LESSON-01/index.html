@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BLOG PREVIEW CARD</title>
+    <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;600&family=Roboto:wght@400;700&display=swap"
+        rel="stylesheet">
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Roboto', Arial, sans-serif;
+            background-color: #eef2f2;
+        }
+
+        h1,
+        h2 {
+            font-family: 'Barlow', Arial, sans-serif;
+        }
+
+        a {
+            color: #444;
+        }
+
+        .container {
+            display: flex;
+            min-height: calc(100vh - 80px);
+            margin-top: 80px;
+        }
+
+        .left-section {
+            position: relative;
+            width: 58%;
+            background-color: white;
+            border-top-right-radius: 50px;
+            padding: 71px 8.6% 0;
+            box-sizing: border-box;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .logo {
+            position: absolute;
+            top: -45px;
+            left: 14.8%;
+            width: 90px;
+            height: 90px;
+            border-radius: 50%;
+            background-color: white;
+            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .left-section>h1 {
+            color: #4055a5;
+            font-size: 44px;
+            font-weight: 600;
+            margin-bottom: 21px;
+        }
+
+        .left-section>p {
+            max-width: 500px;
+            margin: 0;
+            font-size: 15.2px;
+            color: #555;
+            line-height: 1.5;
+        }
+
+        .left-section>p>a {
+            font-weight: bold;
+        }
+
+        .preview {
+            flex: 1;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            max-width: 487px;
+            box-sizing: border-box;
+            min-height: 380px;
+            margin-top: 65px;
+            background-color: #f5d04e;
+            border: 12px solid #111;
+            border-bottom: none;
+            border-radius: 18px 18px 0 0;
+        }
+
+        .preview img {
+            width: 145px;
+        }
+
+        .right-section {
+            width: 42%;
+            padding: 75px 4.3% 80px 5.7%;
+            box-sizing: border-box;
+        }
+
+        .design-system,
+        .designs {
+            display: grid;
+            grid-template-columns: 28px 1fr;
+            column-gap: 39px;
+        }
+
+        .right-section h2 {
+            margin-bottom: 23px;
+            grid-column: 2;
+            font-size: 20px;
+            font-weight: 600;
+        }
+
+        .arrow {
+            margin-left: 12px;
+        }
+
+        .right-section p {
+            margin-top: 0;
+            font-size: 14px;
+            color: #555;
+            line-height: 20px;
+        }
+
+        .icon {
+            width: 28px;
+            height: 28px;
+            margin-top: 2px;
+        }
+
+        .design-system {
+            padding-bottom: 28px;
+            border-bottom: 1px solid #ccc;
+        }
+
+        .designs {
+            padding-top: 22px;
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                flex-direction: column;
+            }
+
+            .left-section,
+            .right-section {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="left-section">
+            <div class="logo">
+                <svg width="46" height="46" viewBox="0 0 46 46" fill="none" stroke-width="2.5" stroke-linecap="round">
+                    <path d="M2 20 C4 33 14 41 27 41" stroke="#4055a5" />
+                    <path d="M23 4 V31" stroke="#67becd" />
+                    <path d="M44 12 L31 17 L44 22" stroke="#67becd" />
+                </svg>
+            </div>
+            <h1>Blog preview card</h1>
+            <p>This is a Figma design file for a Frontend Mentor challenge. Figma is a design tool professional teams
+                use to collaborate on projects. Need help using Figma?
+                <a href="https://hedrick.io/post/figma-for-developers" target="_blank">Read our Figma for developers
+                    article</a>
+            </p>
+            <div class="preview">
+                <img src="./assets/Image.jpg" alt="Blog preview card for HTML and CSS foundations">
+            </div>
+        </div>
+        <div class="right-section">
+            <div class="design-system">
+                <h2>Design System <span class="arrow">&rarr;</span></h2>
+                <svg class="icon" viewBox="0 0 28 28" fill="none" stroke="#67becd" stroke-width="2.5">
+                    <circle cx="14" cy="14" r="11" />
+                    <circle cx="14" cy="14" r="3" fill="#67becd" />
+                    <circle cx="23" cy="6" r="3" fill="#67becd" />
+                    <circle cx="5" cy="22" r="3" fill="#67becd" />
+                </svg>
+                <p>The design system contains all the information for reusable components and styles. It shows colors,
+                    typography styles, and components, including various component states if they're interactive.</p>
+            </div>
+            <div class="designs">
+                <h2>Designs <span class="arrow">&rarr;</span></h2>
+                <svg class="icon" viewBox="0 0 28 28" fill="#f38a2b">
+                    <rect x="1" y="1" width="12" height="26" />
+                    <rect x="15" y="1" width="12" height="7" />
+                    <rect x="15" y="10.5" width="12" height="7" />
+                    <rect x="15" y="20" width="12" height="7" />
+                </svg>
+                <p>The high-fidelity designs help you build responsive, accessible projects. Aim for precision rather
+                    than pixel-perfect replicas. For guidance, see Josh Comeau's
+                    "<a href="https://www.joshwcomeau.com/css/pixel-perfection/" target="_blank">Chasing the
+                        Pixel-Perfect Dream</a>."</p>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>
